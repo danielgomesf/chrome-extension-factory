@@ -1,0 +1,31 @@
+{
+  "name": "extension-factory",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "pnpm -r --no-bail run typecheck",
+    "lint": "eslint .",
+    "build:app": "node tools/run-app.mjs build",
+    "zip:app": "node tools/run-app.mjs zip",
+    "new:app": "node tools/new-app.mjs",
+    "check:cws": "node tools/check-cws.mjs",
+    "privacy": "node tools/generate-privacy.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.10.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "jsdom": "^31.2.0",
+    "typescript": "catalog:",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "catalog:"
+  }
+}

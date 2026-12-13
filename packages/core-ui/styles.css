@@ -1,0 +1,24 @@
+/*
+ * Import from an app entry CSS:
+ *   @import "@factory/core-ui/styles.css";
+ * Tailwind v4 scans this package's components through the @source below.
+ */
+@import "tailwindcss";
+@source "./src";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe7fe;
+  --color-brand-500: #3b6cf6;
+  --color-brand-600: #2752e0;
+  --color-brand-700: #1f41b5;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html, body { @apply bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100; }
+  body { @apply m-0 overflow-x-hidden text-sm; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand-500; }
+}
