@@ -1,0 +1,4 @@
+{
+  "extName": { "message": "__APP_NAME__", "description": "Extension name (max 75 chars)" },
+  "extDescription": { "message": "__DESCRIPTION__", "description": "Store short description (max 132 chars)" }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "__SLUG__",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "postinstall": "wxt prepare",
+    "check:cws": "node ../../tools/check-cws.mjs __SLUG__",
+    "privacy": "node ../../tools/generate-privacy.mjs __SLUG__"
+  },
+  "dependencies": {
+    "@factory/core-i18n": "workspace:*",
+    "@factory/core-licensing": "workspace:*",
+    "@factory/core-messaging": "workspace:*",
+    "@factory/core-storage": "workspace:*",
+    "@factory/core-ui": "workspace:*",
+    "lucide-react": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@factory/test-utils": "workspace:*",
+    "@tailwindcss/vite": "catalog:",
+    "@types/chrome": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@wxt-dev/module-react": "catalog:",
+    "tailwindcss": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "wxt": "catalog:"
+  }
+}
