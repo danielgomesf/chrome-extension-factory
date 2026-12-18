@@ -124,7 +124,7 @@ export function PresetsCard({ call, kinds, intensity, onApply }: { call: Call; k
           }}
         >
           <Input aria-label={t('presetName')} placeholder={t('presetName')} value={name} onChange={(e) => setName(e.target.value)} maxLength={40} />
-          <Button type="submit" size="md" variant="secondary" disabled={!name.trim()}>
+          <Button type="submit" size="md" variant="secondary" className="shrink-0 whitespace-nowrap" disabled={!name.trim()}>
             {t('presetSave')}
           </Button>
         </form>

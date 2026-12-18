@@ -25,7 +25,7 @@ function Main() {
 
   if (state.phase === 'unsupported') {
     return (
-      <Shell variant="popup">
+      <Shell variant="popup" width={360}>
         {header}
         <EmptyState icon={<EyeOff className="size-8" />} title={t('unsupported')} />
       </Shell>
@@ -46,7 +46,7 @@ function Main() {
   };
 
   return (
-    <Shell variant="popup" className="w-[360px] min-w-[360px]">
+    <Shell variant="popup" width={360}>
       {header}
       <ShellBody>
         <Card title={t('manualTitle')}>

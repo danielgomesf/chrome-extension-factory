@@ -64,3 +64,13 @@ describe('components', () => {
     expect(screen.getByRole('link')).toHaveAttribute('rel', 'noopener noreferrer sponsored');
   });
 });
+
+describe('Shell', () => {
+  it('uses a custom popup width without conflicting width classes', async () => {
+    const { Shell } = await import('../src');
+    const { container } = render(<Shell width={360}>x</Shell>);
+    const root = container.firstElementChild as HTMLElement;
+    expect(root.style.width).toBe('360px');
+    expect(root.className).not.toMatch(/w-\[380px\]/);
+  });
+});
