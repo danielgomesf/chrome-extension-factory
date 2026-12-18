@@ -1,0 +1,5 @@
+{
+  "extName": { "message": "Privacy Blur – Ocultar Dados na Tela" },
+  "extDescription": { "message": "Borre e-mails, valores, tokens e qualquer elemento da página antes de compartilhar a tela ou tirar print." },
+  "cmdTogglePause": { "message": "Pausar / retomar o blur nesta aba" }
+}

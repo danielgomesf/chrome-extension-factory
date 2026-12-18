@@ -1,0 +1,5 @@
+{
+  "extName": { "message": "Privacy Blur – Hide Sensitive Info", "description": "Extension name (max 75 chars)" },
+  "extDescription": { "message": "Blur emails, money, tokens and any element on any page before screen sharing or screenshots.", "description": "Store short description (max 132 chars)" },
+  "cmdTogglePause": { "message": "Pause / resume blur on this tab" }
+}
